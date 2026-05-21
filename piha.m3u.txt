@@ -1,0 +1,39 @@
+#EXTINF
+
+#EXTINF:-1 tvg-name="HRT 1" tvg logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/HRT1-logo.png" group-title="Hrvatska",HRT 1
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd
+#EXTINF:-1 tvg-name="HRT 1" tvg logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/HRT1-logo.png" group-title="Hrvatska", HRT 1 (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559121&extension=ts
+#EXTINF:-1 tvg-name="HRT 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/Htv2-logo.png" group-title="Hrvatska",HRT 2
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT2/default/index.mpd
+#EXTINF:-1 tvg-name="HRT 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/Htv2-logo.png" group-title="Hrvatska",HRT 2 (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=889&extension=ts
+#EXTINF:-1 tvg-name="HRT 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/HRT3_Logo_aktuell.png" group-title="Hrvatska",HRT 3
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT3/default/index.mpd
+#EXTINF:-1 tvg-name="HRT 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/HRT3_Logo_aktuell.png" group-title="Hrvatska",HRT 3 (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=888&extension=ts
+#EXTINF:-1 tvg-name="HRT 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/HRT4-logo.png", HRT 4
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
+#EXTINF:-1 tvg-name="HRT 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/HRT4-logo.png", HRT 4 (L2)
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=887&extension=ts
+#EXTINF:-1 tvg-id="HRT INT" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/HRTINT.png" group-title="Hrvatska" tvg-name="HRT INT", HRT INT 
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559125&extension=ts
+#EXTINF:-1 tvg-id="HRT INT" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/HRTINT.png" group-title="Hrvatska" tvg-name="HRT INT", HRT INT (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559126&extension=ts
+#EXTINF:-1 tvg-id=" NOVA TV HD" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name=" NOVA TV HD", NOVA TV HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=884&extension=ts
+#EXTINF:-1 tvg-id=" NOVA TV HD" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name="NOVA TV", NOVA TV (L2)
+#EXTINF:-1 tvg-id=" DOMA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/TV_Doma_logo.png" group-title="" tvg-name="DOMA TV", DOMA TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=883&extension=ts
+#EXTINF:-1 tvg-id=" DOMA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/TV_Doma_logo.png" group-title="Hrvatska" tvg-name="DOMA TV",DOMA TV (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=882&extension=ts
+
+#EXTINF:-1 tvg-name="RTL" tvg-logo="https://www.designtagebuch.de/wp-content/uploads/mediathek//2017/09/rtl-logo-2017.jpg", RTL
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/RTL/default/index.mpd
+
+#EXTINF:-1 tvg-name="RTL 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/RTL_2_Logo.svg/500px-RTL_2_Logo.svg.png", RTL 2
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/RTL2/default/index.mpd
+
+
+
