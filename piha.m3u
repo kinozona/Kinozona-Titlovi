@@ -28,12 +28,56 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=884&exten
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=883&extension=ts
 #EXTINF:-1 tvg-id=" DOMA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/TV_Doma_logo.png" group-title="Hrvatska" tvg-name="DOMA TV",DOMA TV (L2)
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=882&extension=ts
-
-#EXTINF:-1 tvg-name="RTL" tvg-logo="https://www.designtagebuch.de/wp-content/uploads/mediathek//2017/09/rtl-logo-2017.jpg", RTL
+#EXTINF:-1 tvg-name="RTL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Rtl-logo.svg/1920px-Rtl-logo.svg.png", RTL
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/RTL/default/index.mpd
-
-#EXTINF:-1 tvg-name="RTL 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/RTL_2_Logo.svg/500px-RTL_2_Logo.svg.png", RTL 2
+#EXTINF:-1 tvg-id="RTL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Rtl-logo.svg/1920px-Rtl-logo.svg.png" group-title="Hrvatska" tvg-name="RTL", RTL (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=881&extension=ts
+#EXTINF:-1 tvg-name="RTL 2" group-title="Hrvatska" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/rtvqqx1433453722.png", RTL 2
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/RTL2/default/index.mpd
+#EXTINF:-1 tvg-id="RTL 2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/rtvqqx1433453722.png" group-title="Hrvatska" tvg-name="RTL 2", RTL 2 (L2)
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559131&extension=ts
 
+#EXTINF:-1 tvg-id="RTL PASSION" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/RTL_Passion_%28Croatia_-_2015-%29.jpg/revision/latest?cb=20170812160603" group-title="Hrvatska" tvg-name="RTL PASSION", RTL PASSION
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=879&extension=ts
+#EXTINF:-1 tvg-id="RTL CRIME" tvg-logo="" group-title="Hrvatska" tvg-name="RTL CRIME", RTL CRIME
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=878&extension=ts
+#EXTINF:-1 tvg-id="RTL LIVING" tvg-logo="" group-title="Hrvatska" tvg-name="RTL LIVING", RTL LIVING
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=877&extension=ts
+#EXTINF:-1 tvg-id="RTL ADRIA" tvg-logo="" group-title="Hrvatska" tvg-name="RTL ADRIA", RTL ADRIA
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559382&extension=ts
+#EXTINF:-1 tvg-id=" RTL KOCKICA HD" tvg-logo="" group-title="Hrvatska" tvg-name=" RTL KOCKICA HD", RTL KOCKICA HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=876&extension=ts
+#EXTINF:-1 tvg-id=" POSAVINA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/Posavina_TV.png" group-title="Hrvatska" tvg-name=" POSAVINA TV", POSAVINA TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=875&extension=ts
+#EXTINF:-1 tvg-id=" Z1" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/z1.png" group-title="Hrvatska" tvg-name=" Z1", Z1
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=874&extension=ts
+#EXTINF:-1 tvg-id=" N1" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/N1_logo.svg.png" group-title="Hrvatska" tvg-name=" N1", N1
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=873&extension=ts
+#EXTINF:-1 tvg-id=" DU TV HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/dutv.png" group-title="Hrvatska" tvg-name=" DU TV HD", DU TV HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559381&extension=ts
+#EXTINF:-1 tvg-id=" TV NOVA PULA HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/BOSNA/Nova_BH_logo_(2023).png" group-title="Hrvatska" tvg-name=" TV NOVA PULA HD", TV NOVA PULA HD
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559380&extension=ts
+#EXTINF:-1 tvg-id=" VINKOVACKA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/vinkovacka.png" group-title="Hrvatska" tvg-name=" VINKOVACKA TV", VINKOVACKA TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=872&extension=ts
+#EXTINF:-1 tvg-id=" SLAVONSKA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/slavonska.png" group-title="Hrvatska" tvg-name=" SLAVONSKA TV", SLAVONSKA TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=871&extension=ts
+#EXTINF:-1 tvg-id=" NARODNI TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/Narodni_Logo_2.png" group-title="Hrvatska" tvg-name=" NARODNI TV", NARODNI TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=870&extension=ts
+#EXTINF:-1 tvg-id=" LAUDATO TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/LaudatoTV.png" group-title="Hrvatska" tvg-name=" LAUDATO TV", LAUDATO TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=869&extension=ts
+#EXTINF:-1 tvg-id=" JABUKA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/Jabuka_TV.png" group-title="Hrvatska" tvg-name=" JABUKA TV", JABUKA TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=867&extension=ts
+#EXTINF:-1 tvg-id=" KANAL RI" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/kanalRi_logo_v3.png" group-title="Hrvatska" tvg-name=" KANAL RI", KANAL RI
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=865&extension=ts
+#EXTINF:-1 tvg-id=" LIBERTAS TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/LibertasTV.png" group-title="Hrvatska" tvg-name=" LIBERTAS TV", LIBERTAS TV
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=864&extension=ts
+#EXTINF:-1 tvg-id=" MREŽA ZAGREB" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/mreza-zg-tv.png" group-title="Hrvatska" tvg-name=" MREŽA ZAGREB", MREŽA ZAGREB
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=863&extension=ts
+#EXTINF:-1 tvg-id=" MREŽA SPLIT" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/mreza-zg-tv.png" group-title="Hrvatska" tvg-name=" MREŽA SPLIT", MREŽA SPLIT
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=862&extension=ts
+#EXTINF:-1 tvg-id=" TV BANOVINA" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/tvbanovina.png" group-title="Hrvatska" tvg-name=" TV BANOVINA", TV BANOVINA
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=861&extension=ts
+#EXTINF:-1 tvg-id=" VTV TELEVIZIJA" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/VTV_televizija_Logo.png" group-title="Hrvatska" tvg-name=" VTV TELEVIZIJA", VTV TELEVIZIJA
+http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=859&extension=ts
 
 
