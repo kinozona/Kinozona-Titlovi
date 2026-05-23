@@ -16,9 +16,9 @@ https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 #EXTINF:-1 tvg-name="HRT 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/HRT4-logo.png", HRT 4 (L2)
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=887&extension=ts
-#EXTINF:-1 tvg-id="HRT INT" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/HRTINT.png" group-title="Hrvatska" tvg-name="HRT INT", HRT INT 
+#EXTINF:-1 tvg-id="HRT International" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/HRTINT.png" group-title="Hrvatska" tvg-name="HRT International", HRT International 
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559125&extension=ts
-#EXTINF:-1 tvg-id="HRT INT" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/HRTINT.png" group-title="Hrvatska" tvg-name="HRT INT", HRT INT (L2)
+#EXTINF:-1 tvg-id="HRT International" tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/HRTINT.png" group-title="Hrvatska" tvg-name="HRT International", HRT International (L2)
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559126&extension=ts
 #EXTINF:-1 tvg-id=" NOVA TV HD" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name=" NOVA TV HD", NOVA TV HD
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=884&extension=ts
