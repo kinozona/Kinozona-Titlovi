@@ -48,8 +48,14 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=878&exten
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=877&extension=ts
 #EXTINF:-1 tvg-id="RTL ADRIA" tvg-logo="" group-title="Hrvatska" tvg-name="RTL ADRIA", RTL ADRIA
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559382&extension=ts
-#EXTINF:-1 tvg-id=" RTL KOCKICA HD" tvg-logo="" group-title="Hrvatska" tvg-name=" RTL KOCKICA HD", RTL KOCKICA HD
+
+
+#EXTINF:-1 tvg-id="RTL KOCKICA" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/thumb/d/d9/RTL-Kockica-Logo.png/250px-RTL-Kockica-Logo.png" group-title="Hrvatska" tvg-name="RTL KOCKICA", RTL KOCKICA
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=876&extension=ts
+#EXTINF:-1 tvg-id="RTL KOCKICA" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/thumb/d/d9/RTL-Kockica-Logo.png/250px-RTL-Kockica-Logo.png" group-title="Hrvatska" tvg-name="RTL KOCKICA", RTL KOCKICA
+https://d1rzyyum8t0q1e.cloudfront.net/rtl-kockica/playlist.m3u8
+
+
 #EXTINF:-1 tvg-id=" POSAVINA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/Posavina_TV.png" group-title="Hrvatska" tvg-name=" POSAVINA TV", POSAVINA TV
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=875&extension=ts
 #EXTINF:-1 tvg-id=" Z1" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/z1.png" group-title="Hrvatska" tvg-name=" Z1", Z1
