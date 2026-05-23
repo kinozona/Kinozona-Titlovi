@@ -23,10 +23,11 @@ http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=559126&ex
 #EXTINF:-1 tvg-id=" NOVA TV HD" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name=" NOVA TV HD", NOVA TV HD
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=884&extension=ts
 
-#EXTINF:-1 tvg-id=" NOVA TV" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name="NOVA TV", NOVA TV
+#EXTINF:-1 tvg-id="NOVA TV" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name="NOVA TV", NOVA TV
 https://str.gledamsport.com/proxy.php?c=nova&path=mono.m3u8&type=playlist
+#EXTINF:-1 tvg-id="NOVA TV" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name="NOVA TV", NOVA TV (L2)
+http://placa.work:5115/Gv45MiniXX12DF/TFX3BsBJG/583
 
-#EXTINF:-1 tvg-id=" NOVA TV HD" tvg-logo="https://novatv.dnevnik.hr/static/hr/cms/novatv/img/fb-profile.png?4" group-title="Hrvatska" tvg-name="NOVA TV", NOVA TV (L2)
 #EXTINF:-1 tvg-id=" DOMA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/TV_Doma_logo.png" group-title="" tvg-name="DOMA TV", DOMA TV
 http://line.tivi-ott.net:80/play/live.php?mac=00:1A:79:1C:0A:01&stream=883&extension=ts
 #EXTINF:-1 tvg-id=" DOMA TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/HRVATSKA/TV_Doma_logo.png" group-title="Hrvatska" tvg-name="DOMA TV",DOMA TV (L2)
