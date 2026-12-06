@@ -1,7 +1,7 @@
 #EXTINF:-1 tvg-name="Big Buck Bunny (2008)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="DEMO",Big Buck Bunny (2008)
 https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
 
-#EXTINF:-1 tvg-name="Elephants Dream (2006)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" group-title="DEMO,Elephants Dream (2006)
+#EXTINF:-1 tvg-name="Elephants Dream (2006)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" group-title="DEMO",Elephants Dream (2006)
 https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
 
 #EXTINF:-1 tvg-name="Sintel (2010)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg" group-title="VOD | DEMO MOVIES",Sintel (2010)
@@ -10,7 +10,7 @@ https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
 #EXTINF:-1 tvg-name="Tears of Steel (2012)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg" group-title="VOD | DEMO MOVIES",Tears of Steel (2012)
 https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
 
-#EXTINF:-1 group-title="DEMO,Big Buck Bunny - HLS Demo
+#EXTINF:-1 group-title="DEMO",Big Buck Bunny - HLS Demo
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
 #EXTINF:-1 group-title="DEMO",Apple HLS - Audio and Subtitle Test
