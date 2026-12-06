@@ -1,17 +1,37 @@
-#EXTINF:-1 tvg-name="Big Buck Bunny (2008)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="VOD | DEMO MOVIES",Big Buck Bunny (2008)
+#EXTM3U
+
+#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",Big Buck Bunny (2008)
 https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
 
-#EXTINF:-1 tvg-name="Elephants Dream (2006)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" group-title="VOD | DEMO MOVIES",Elephants Dream (2006)
+#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg",Elephants Dream (2006)
 https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
 
-#EXTINF:-1 tvg-name="Sintel (2010)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg" group-title="VOD | DEMO MOVIES",Sintel (2010)
+#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg",Sintel (2010)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
 
-#EXTINF:-1 tvg-name="Tears of Steel (2012)" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg" group-title="VOD | DEMO MOVIES",Tears of Steel (2012)
+#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg",Tears of Steel (2012)
 https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
 
-#EXTINF:-1 group-title="VOD | DEMO MOVIES",Big Buck Bunny - HLS Demo
+#EXTINF:-1 type="movie" group-title="HLS TEST",Big Buck Bunny - HLS Demo
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
-#EXTINF:-1 group-title="VOD | DEMO MOVIES",Apple HLS - Audio and Subtitle Test
+#EXTINF:-1 type="movie" group-title="HLS TEST",Apple HLS - Audio and Subtitle Test
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+
+#EXTINF:-1 tvg-id="DW.de@English" group-title="INTERNATIONAL NEWS",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+
+#EXTINF:-1 tvg-id="DW.de@Espanol" group-title="INTERNATIONAL NEWS",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+
+#EXTINF:-1 tvg-id="France24.fr@English" group-title="INTERNATIONAL NEWS",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="France24.fr@French" group-title="INTERNATIONAL NEWS",France 24 Français
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="France24.fr@Spanish" group-title="INTERNATIONAL NEWS",France 24 Español
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="tagesschau24.de@SD" group-title="GERMANY",Tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
