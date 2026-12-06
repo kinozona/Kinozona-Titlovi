@@ -1,21 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",Big Buck Bunny (2008)
+#EXTINF:-1 type="livetv" group-title="DEMO" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",Big Buck Bunny (2008)
 https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
 
-#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg",Elephants Dream (2006)
+#EXTINF:-1 type="livetv" group-title="DEMO" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg",Elephants Dream (2006)
 https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
 
-#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg",Sintel (2010)
+#EXTINF:-1 type="livetv" group-title="DEMO" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg",Sintel (2010)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
 
-#EXTINF:-1 type="movie" group-title="DEMO MOVIES" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg",Tears of Steel (2012)
+#EXTINF:-1 type="livetv" group-title="DEMO" tvg-logo="https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg",Tears of Steel (2012)
 https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
 
-#EXTINF:-1 type="movie" group-title="HLS TEST",Big Buck Bunny - HLS Demo
+#EXTINF:-1 type="livetv" group-title="DEMO",Big Buck Bunny - HLS Demo
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
-#EXTINF:-1 type="movie" group-title="HLS TEST",Apple HLS - Audio and Subtitle Test
+#EXTINF:-1 type="livetv" group-title="DEMO",Apple HLS - Audio and Subtitle Test
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
 
 #EXTINF:-1 tvg-id="DW.de@English" group-title="INTERNATIONAL NEWS",DW English
